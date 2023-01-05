@@ -1,0 +1,25 @@
+Enable Antistasi Plus as ordinary mod for server, then fill mission config with this:
+
+```cpp
+class Missions {
+   class Mission1 {
+       template ="Antistasi_mapname.mapname";
+       difficulty = "Custom";
+       class Params {
+          autoLoadLastGame = 60;
+          LogLevel = 2;
+          A3A_logDebugConsole = 1;
+     };
+  };
+};
+```
+Templates (for `template` field above):
+- `Antistasi_Altis.Altis` 
+- `Antistasi_Malden.Malden` 
+- `Antistasi_SefrouRamal.SefrouRamal` 
+- `Antistasi_Enoch.Enoch` 
+- `Antistasi_blud_vidda.blud_vidda` 
+- `Antistasi_cup_chernarus_A3.cup_chernarus_A3` 
+- `Antistasi_Esseker.Esseker` 
+- `Antistasi_Napf.Napf` 
+- `Antistasi_vt7.vt7` 
