@@ -2,3 +2,4 @@
 - Freestyles Crash Landing (breaks aircraft event handlers by forcing them to execute each frame thus tanking server FPS)
 - Specialist Military Arms and other unsupported content mods are suspicious, as Antistasi Plus parses configs and if config is broken it may break config parsing which may result in, for example, no loot or much less loot in loot crates)
 - Fire Support Plus (fully breaks Antistasi's healing system)
+- Interiors for CUP. It's very likely that running this mod while playing on Chernarus 2020 may lead to crashes
