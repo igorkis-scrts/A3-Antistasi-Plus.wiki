@@ -1,4 +1,4 @@
-- ASR AI, VCOM AI, LAMBS Danger, Project Injury Reaction and other kinds of AI mods (AI units may leave objective zone, refuse to follow waypoints placed by various gameplay systems, refusing to follow player orders etc)
+- ASR AI, VCOM AI, LAMBS Danger, Project Injury Reaction and all other kinds of AI mods (AI units may leave objective zone, refuse to follow waypoints placed by various gameplay systems, refusing to follow player orders etc)
 - Freestyles Crash Landing (breaks aircraft event handlers by forcing them to execute each frame thus tanking server FPS)
 - Specialist Military Arms and other unsupported content mods are suspicious, as Antistasi Plus parses configs and if config is broken it may break config parsing which may result in, for example, no loot or much less loot in loot crates)
 - Fire Support Plus (fully breaks Antistasi's healing system)
