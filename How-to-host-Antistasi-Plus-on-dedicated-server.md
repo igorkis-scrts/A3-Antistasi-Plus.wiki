@@ -23,3 +23,8 @@ Templates (for `template` field above):
 - `Antistasi_Esseker.Esseker` 
 - `Antistasi_Napf.Napf` 
 - `Antistasi_vt7.vt7` 
+- `Antistasi_Sehreno.Sehreno`
+- `Antistasi_takistan.takistan`
+- `Antistasi_Tanoa.Tanoa`
+- `Antistasi_vn_khe_sanh.vn_khe_sanh`
+- `Antistasi_cam_lao_nam.cam_lao_nam`
