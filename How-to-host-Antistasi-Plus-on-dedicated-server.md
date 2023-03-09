@@ -28,3 +28,4 @@ Templates (for `template` field above):
 - `Antistasi_Tanoa.Tanoa`
 - `Antistasi_vn_khe_sanh.vn_khe_sanh`
 - `Antistasi_cam_lao_nam.cam_lao_nam`
+- `Antistasi_gm_weferlingen_summer.gm_weferlingen_summer`
