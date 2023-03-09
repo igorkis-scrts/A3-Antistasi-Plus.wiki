@@ -1,4 +1,4 @@
-Enable Antistasi Plus as ordinary mod for server, then fill mission config with this:
+Enable Antistasi Plus as ordinary mod (server, clients and HCs should use it, it's not server-side only), then fill mission config with this:
 
 ```cpp
 class Missions {
